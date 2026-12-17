@@ -7,15 +7,15 @@
 
 ---
 
+
 ## 🎓 Education & Certifications
 
 🏫 [Master of Science in Data Science](https://coursera.org/share/6eacd82dbb9596f815e8f969f9d0c5f1) — Ball State University *(In Progress)*  
-🏆 [IBM Data Science Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/5CFTWUBT1ZPY) — Coursera / IBM *(Completed)*  
-🎓 [IBM Data Science Specialization](https://www.coursera.org/account/accomplishments/specialization/BXT65HQWG1Y6) — Coursera / IBM *(Completed)*  
-🐍 [Python for Everybody](https://coursera.org/share/011a9af3b2b74e249a26e6617fd173cd) — University of Michigan *(Completed)*  
-🏅 [](https://www.coursera.org/account/accomplishments/verify/1HXX3C67VHB2) — Coursera *(Completed)*
-🏅 [Financial Analytics](https://coursera.org/share/0324686108049192eae2deb4c5736fe4) — Coursera *(Completed)*
-🏅 [Foundations of Data Analytics](https://coursera.org/share/91787cec898daae8e87f8a28c5dc421e) — Coursera *(Completed)*
+🏆 [IBM Data Science Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/5CFTWUBT1ZPY) — IBM *(Completed)*  
+🎓 [IBM Data Science Specialization](https://www.coursera.org/account/accomplishments/specialization/BXT65HQWG1Y6) — IBM *(Completed)*  
+🧠 [Deep Learning](https://coursera.org/share/200657fc432438829342ee7dbcb28c19) — DeepLearning.AI *(Completed)*  
+🐍 [Python for Everybody](https://coursera.org/share/011a9af3b2b74e249a26e6617fd173cd) — University of Michigan *(Completed)*
+
 
 ---
 
